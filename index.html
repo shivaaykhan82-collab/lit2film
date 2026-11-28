@@ -4,504 +4,316 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101014">
-<title>Lit2Film | Heritage Into Cinema</title>
+<meta name="description" content="Lit2Film transforms the literary heritage of Pashto, Sindhi, Balochi and Punjabi into cinematic stories for the world.">
+<title>Lit2Film | Literature Meets Cinema</title>
 <style>
 :root {
-  --bg:#101014;
-  --panel:#1b1b22;
-  --gold:#d6b779;
-  --cream:#f5efe4;
-  --muted:#aaa6ad;
-  --line:#383740;
+  --bg:#10100f;
+  --panel:#191916;
+  --gold:#d6ad68;
+  --cream:#f2eadb;
+  --muted:#aaa397;
+  --line:#39352d;
 }
-* {box-sizing:border-box}
-html {scroll-behavior:smooth}
-body {
-  margin:0;background:var(--bg);color:var(--cream);
-  font-family:Arial,sans-serif;line-height:1.65;
-}
-header {
-  padding:18px 6%;display:flex;justify-content:space-between;
-  align-items:center;border-bottom:1px solid var(--line);
-  position:sticky;top:0;background:#101014f5;z-index:5;
-}
-.logo {font:28px Georgia,serif;letter-spacing:2px}
-.logo span {color:var(--gold)}
-nav {display:flex;gap:18px;flex-wrap:wrap}
-nav a {font-size:12px;color:var(--muted);text-decoration:none}
-nav a:hover {color:var(--gold)}
-.hero {
-  min-height:480px;padding:80px 8%;text-align:center;
-  display:flex;flex-direction:column;justify-content:center;
-  align-items:center;
-  background:radial-gradient(ellipse at center,#453329,#201c20 50%,#101014);
-}
-.eyebrow {color:var(--gold);font-size:11px;letter-spacing:3px}
-h1 {
-  font:normal clamp(42px,7vw,75px)/1.1 Georgia,serif;
-  margin:20px 0;
-}
-.hero p {max-width:700px;color:#d1c9bd}
-button,.btn {
-  display:inline-block;padding:12px 20px;border-radius:6px;
-  background:var(--gold);color:#17140e;border:0;
-  font-weight:bold;cursor:pointer;text-decoration:none;
-}
-main {max-width:1100px;margin:auto;padding:50px 20px}
-section {margin-bottom:70px;scroll-margin-top:100px}
-h2 {font:normal 34px Georgia,serif;margin:8px 0}
-h3 {font:normal 23px Georgia,serif;color:var(--gold)}
-.muted {color:var(--muted);font-size:13px}
-.grid {display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
-.card {
-  background:var(--panel);border:1px solid var(--line);
-  border-radius:11px;padding:22px;
-}
-.card:hover {border-color:var(--gold)}
-.card p {color:var(--muted);font-size:13px}
-.number {font:30px Georgia,serif;color:var(--gold)}
-.tag {
-  display:inline-block;padding:3px 10px;margin:3px;
-  border:1px solid #62533d;border-radius:20px;
-  color:var(--gold);font-size:11px;
-}
-input,select,textarea {
-  width:100%;background:#111118;color:var(--cream);
-  border:1px solid #45434c;border-radius:7px;
-  padding:12px;font:inherit;
-}
-label {display:block;margin:14px 0 6px;font-size:13px}
-textarea {min-height:140px;resize:vertical}
-input:focus,textarea:focus,select:focus {
-  outline:1px solid var(--gold);
-}
-.toolbar {display:flex;gap:10px;margin:18px 0}
-.toolbar input {flex:1}
-.toolbar select {width:auto;min-width:145px}
-.library {display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.work {
-  background:var(--panel);border:1px solid var(--line);
-  border-radius:10px;padding:17px;
-}
-.work h3 {font-size:20px}
-.work button {margin-top:12px}
-.studio {
-  background:var(--panel);border:1px solid var(--line);
-  border-radius:12px;padding:24px;
-}
-.two {display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.output {
-  display:none;margin-top:22px;padding:20px;
-  background:#14141a;border:1px solid var(--line);
-  border-radius:10px;
-}
-.scene {
-  background:#25252e;padding:16px;margin:13px 0;
-  border-left:3px solid var(--gold);border-radius:5px;
-}
-.scene small {color:var(--gold);letter-spacing:2px}
-.scene p {white-space:pre-wrap}
-.note {
-  background:#29252a;padding:13px;border-radius:8px;
-  font-size:12px;color:#c9beb4;margin-top:15px;
-}
-footer {
-  text-align:center;padding:35px;border-top:1px solid var(--line);
-  color:var(--muted);font-size:12px;
-}
-@media(max-width:650px) {
-  header {padding:14px;gap:10px}
-  nav {gap:9px}
-  nav a {font-size:10px}
-  .grid,.two,.library {grid-template-columns:1fr}
-  .toolbar {flex-direction:column}
-  .toolbar select {width:100%}
-  .studio {padding:16px}
-  main {padding:35px 15px}
-}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:Georgia,serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.container{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#10100fee;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:27px;font-weight:bold;letter-spacing:1px;color:var(--gold)}
+.logo span{color:var(--cream)}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted)}
+nav a:hover{color:var(--gold)}
+.hero{padding:105px 0 95px;background:linear-gradient(90deg,#10100f 15%,#10100fdd 65%,#10100f88),radial-gradient(ellipse at 85% 30%,#6d492b 0%,#252019 30%,#10100f 70%)}
+.eyebrow{color:var(--gold);font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(43px,7vw,78px);line-height:1.08;max-width:820px;margin:22px 0}
+h1 em{color:var(--gold);font-weight:normal}
+.hero p{max-width:650px;color:#c5bdae;font-size:18px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:12px 22px;border:1px solid var(--gold);background:var(--gold);color:#17130d;font: bold 13px Arial,sans-serif}
+.btn.secondary{background:transparent;color:var(--gold)}
+section{padding:78px 0;border-bottom:1px solid var(--line)}
+.section-head{margin-bottom:32px}
+.section-head h2{font-size:clamp(29px,4vw,43px);margin:8px 0}
+.section-head p{color:var(--muted);max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);padding:23px;min-height:190px;transition:.2s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.card .symbol{font-size:30px;color:var(--gold)}
+.card h3{font-size:22px;margin:10px 0 5px}
+.card p{font:14px/1.6 Arial,sans-serif;color:var(--muted)}
+.tag{font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.panel{background:var(--panel);border:1px solid var(--line);padding:25px}
+.panel h3{font-size:23px;margin-bottom:10px}
+.panel p{color:var(--muted);font-size:15px}
+input,select,textarea{width:100%;padding:13px;background:#11110f;border:1px solid var(--line);color:var(--cream);margin:7px 0 16px;border-radius:0}
+label{font:12px Arial,sans-serif;color:var(--gold);letter-spacing:1px}
+textarea{min-height:125px;resize:vertical}
+.library-tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.library-tools input{flex:1;min-width:220px;margin:0}
+.library-tools select{width:auto;min-width:170px;margin:0}
+.work{background:var(--panel);border:1px solid var(--line);padding:20px;margin-bottom:12px}
+.work h3{font-size:20px}
+.work p{font:14px/1.6 Arial,sans-serif;color:var(--muted);margin-top:5px}
+.work .tag{display:block;margin-bottom:5px}
+.studio{background:linear-gradient(145deg,#211d16,#151512)}
+.output{display:none;margin-top:25px;padding:24px;border:1px solid var(--gold);background:#11110f}
+.output h3{color:var(--gold);margin:15px 0 5px}
+.output p{color:#c8c0b4}
+footer{padding:35px 0;color:var(--muted);font:12px Arial,sans-serif}
+footer strong{color:var(--gold)}
+.note{font:12px/1.7 Arial,sans-serif;color:var(--muted);margin-top:18px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.nav{align-items:flex-start;padding:15px 0;flex-direction:column}nav{gap:13px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.hero{padding:70px 0}.hero p{font-size:16px}section{padding:55px 0}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">LIT<span>2</span>FILM</div>
-  <nav>
-    <a href="#heritage">HERITAGE</a>
-    <a href="#library">LIBRARY</a>
-    <a href="#studio">FILM STUDIO</a>
-    <a href="#mission">MISSION</a>
-  </nav>
+<div class="container nav">
+<a class="logo" href="#">LIT<span>2</span>FILM</a>
+<nav>
+<a href="#mission">Mission</a>
+<a href="#heritage">Heritage</a>
+<a href="#library">Library</a>
+<a href="#studio">Adaptation Studio</a>
+</nav>
+</div>
 </header>
 
-<div class="hero">
-  <div class="eyebrow">LITERATURE · CULTURE · CINEMA</div>
-  <h1>Forgotten Stories.<br>Unforgettable Cinema.</h1>
-  <p>
-    Bringing the literary heritage of Pashto, Sindhi, Balochi
-    and Punjabi traditions into international cinema.
-    Discover extraordinary stories and transform literary
-    heritage into cinematic experiences.
-  </p>
-  <a class="btn" href="#heritage">Explore Literary Heritage</a>
-</div>
-
 <main>
+<section class="hero">
+<div class="container">
+<div class="eyebrow">Literary heritage · Cinematic imagination</div>
+<h1>Every culture has a story.<br>Every story deserves a <em>screen.</em></h1>
+<p>Lit2Film is a creative platform dedicated to discovering, preserving and transforming the literary heritage of South Asia into powerful cinematic experiences for audiences around the world.</p>
+<div class="actions">
+<a class="btn" href="#heritage">Explore Literary Heritage</a>
+<a class="btn secondary" href="#studio">Enter Adaptation Studio</a>
+</div>
+</div>
+</section>
 
 <section id="mission">
-  <div class="eyebrow">OUR PURPOSE</div>
-  <h2>Literary Heritage Deserves a Global Audience</h2>
-  <p class="muted">
-    Lit2Film connects regional literary traditions with
-    modern storytelling, film development and international
-    audiences. Our mission is to discover, understand,
-    preserve and adapt remarkable literary works.
-  </p>
-  <div class="grid">
-    <div class="card">
-      <div class="number">01</div>
-      <h3>Discover</h3>
-      <p>Explore literary works, manuscripts, poetry and
-      oral storytelling traditions.</p>
-    </div>
-    <div class="card">
-      <div class="number">02</div>
-      <h3>Research</h3>
-      <p>Understand historical backgrounds, language,
-      characters, themes and cultural meanings.</p>
-    </div>
-    <div class="card">
-      <div class="number">03</div>
-      <h3>Adapt</h3>
-      <p>Develop screenplays, cinematic characters,
-      dialogue and visual storyboards.</p>
-    </div>
-    <div class="card">
-      <div class="number">04</div>
-      <h3>Reach the World</h3>
-      <p>Connect literary heritage with filmmakers,
-      production companies and international audiences.</p>
-    </div>
-  </div>
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">Our purpose</div>
+<h2>From forgotten pages to unforgettable cinema.</h2>
+<p>Many remarkable literary traditions remain underrepresented in international cinema. Lit2Film aims to build a bridge between regional literature, cultural research, storytelling and filmmaking.</p>
+</div>
+<div class="two">
+<div class="panel">
+<h3>Preserve the heritage</h3>
+<p>Discover poetry, folk narratives, epics, romances, oral traditions and literary works. Record their historical and cultural backgrounds with respect for their original communities.</p>
+</div>
+<div class="panel">
+<h3>Bring stories to the screen</h3>
+<p>Explore how literary characters, conflicts, emotions and cultural worlds can be developed into feature films, short films, documentaries and series.</p>
+</div>
+</div>
+</div>
 </section>
 
 <section id="heritage">
-  <div class="eyebrow">OUR FOUR LITERARY WORLDS</div>
-  <h2>Explore Our Heritage</h2>
-  <p class="muted">
-    Four rich literary traditions form the foundation
-    of our first collection.
-  </p>
-  <div class="grid">
-    <div class="card">
-      <div class="number">01 / PASHTO</div>
-      <h3>Pashto Literature</h3>
-      <p>Classical poetry, heroic narratives, folk romance,
-      Sufi traditions and oral storytelling.</p>
-      <span class="tag">Poetry</span>
-      <span class="tag">Folklore</span>
-      <span class="tag">Heroic narratives</span>
-    </div>
-    <div class="card">
-      <div class="number">02 / SINDHI</div>
-      <h3>Sindhi Literature</h3>
-      <p>Sufi poetry, folk romances, philosophical writing
-      and the literary heritage of Sindh.</p>
-      <span class="tag">Sufi poetry</span>
-      <span class="tag">Romance</span>
-      <span class="tag">Folklore</span>
-    </div>
-    <div class="card">
-      <div class="number">03 / BALOCHI</div>
-      <h3>Balochi Literature</h3>
-      <p>Oral epics, heroic poetry, traditional narratives
-      and stories passed through generations.</p>
-      <span class="tag">Oral epics</span>
-      <span class="tag">Heroic poetry</span>
-      <span class="tag">Folklore</span>
-    </div>
-    <div class="card">
-      <div class="number">04 / PUNJABI</div>
-      <h3>Punjabi Literature</h3>
-      <p>Romantic epics, Sufi poetry, folk narratives
-      and historical literary traditions.</p>
-      <span class="tag">Romance</span>
-      <span class="tag">Sufi poetry</span>
-      <span class="tag">Folk narratives</span>
-    </div>
-  </div>
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">Our first four collections</div>
+<h2>Four literary worlds. Countless stories.</h2>
+<p>We begin with four rich literary traditions, each with its own language, history, imagination and storytelling identity.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="symbol">پ</div><h3>Pashto</h3><p>Classical poetry, heroic narratives, folk stories and the works of great Pashto poets.</p></div>
+<div class="card"><div class="symbol">سن</div><h3>Sindhi</h3><p>Sufi poetry, legendary romances, spiritual journeys and cultural storytelling.</p></div>
+<div class="card"><div class="symbol">بلوچ</div><h3>Balochi</h3><p>Oral epics, heroic traditions, folklore, historical memory and poetic narratives.</p></div>
+<div class="card"><div class="symbol">پنج</div><h3>Punjabi</h3><p>Romantic epics, Sufi literature, folk traditions and unforgettable characters.</p></div>
+</div>
+</div>
 </section>
 
 <section id="library">
-  <div class="eyebrow">DISCOVER THE STORIES</div>
-  <h2>Heritage Library</h2>
-  <p class="muted">
-    Search our initial collection of literary works
-    and storytelling traditions.
-  </p>
-  <div class="toolbar">
-    <input id="search" placeholder="Search literature or author...">
-    <select id="filter">
-      <option value="all">All traditions</option>
-      <option>Pashto</option>
-      <option>Sindhi</option>
-      <option>Balochi</option>
-      <option>Punjabi</option>
-    </select>
-  </div>
-  <div class="library" id="works"></div>
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">Knowledge library</div>
+<h2>Discover the original stories.</h2>
+<p>Explore a starting catalogue of authors and works that could inspire future cinematic adaptations.</p>
+</div>
+<div class="library-tools">
+<input id="search" type="search" placeholder="Search titles, authors or traditions..." oninput="filterWorks()">
+<select id="filter" onchange="filterWorks()">
+<option value="all">All traditions</option>
+<option value="Pashto">Pashto</option>
+<option value="Sindhi">Sindhi</option>
+<option value="Balochi">Balochi</option>
+<option value="Punjabi">Punjabi</option>
+</select>
+</div>
+<div id="works"></div>
+<p class="note">This is an introductory catalogue, not a complete scholarly bibliography. Before adapting a work, verify its original text, authorship, historical context, translation and copyright status.</p>
+</div>
 </section>
 
-<section id="studio">
-  <div class="eyebrow">LITERATURE TO CINEMA</div>
-  <h2>Film Adaptation Studio</h2>
-  <p class="muted">
-    Start developing a literary work into a cinematic concept.
-  </p>
-  <div class="studio">
-    <label for="sourceTitle">Literary work title</label>
-    <input id="sourceTitle" placeholder="Enter the work's title">
-
-    <div class="two">
-      <div>
-        <label for="language">Literary tradition</label>
-        <select id="language">
-          <option>Pashto</option>
-          <option>Sindhi</option>
-          <option>Balochi</option>
-          <option>Punjabi</option>
-        </select>
-      </div>
-      <div>
-        <label for="style">Film format</label>
-        <select id="style">
-          <option>Realistic historical film</option>
-          <option>Animated film</option>
-          <option>Documentary</option>
-          <option>Fantasy adaptation</option>
-          <option>Television series</option>
-        </select>
-      </div>
-    </div>
-
-    <label for="text">Literary text or story summary</label>
-    <textarea id="text" placeholder="Paste a passage you have permission to use, or describe the story, characters and important events."></textarea>
-
-    <label for="vision">Cultural meaning and film vision</label>
-    <textarea id="vision" placeholder="What cultural values, themes, historical details and emotions should the adaptation preserve?"></textarea>
-
-    <div class="note">
-      This first prototype creates a preliminary scene plan
-      using a structured template. It does not yet provide
-      AI literary analysis, translation or video generation.
-      Commercial adaptations must respect copyright and
-      cultural permissions.
-    </div>
-
-    <p><button id="generate">Develop Film Concept →</button></p>
-
-    <div class="output" id="output">
-      <div class="eyebrow">YOUR FILM DEVELOPMENT DRAFT</div>
-      <h2 id="resultTitle"></h2>
-      <p class="muted" id="resultInfo"></p>
-      <div id="scenes"></div>
-      <button id="download">Download Screenplay Plan</button>
-    </div>
-  </div>
+<section id="studio" class="studio">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">Creative development</div>
+<h2>Literature to Film Adaptation Studio</h2>
+<p>Start developing a literary work into a cinematic concept. Describe the source story and your vision. The prototype will prepare a basic five-part story outline.</p>
+</div>
+<div class="panel">
+<form id="adaptForm">
+<div class="two">
+<div>
+<label for="title">WORK OR STORY TITLE</label>
+<input id="title" required placeholder="Enter the title">
+</div>
+<div>
+<label for="language">LITERARY TRADITION</label>
+<select id="language">
+<option>Pashto</option><option>Sindhi</option><option>Balochi</option><option>Punjabi</option>
+</select>
+</div>
+</div>
+<div class="two">
+<div>
+<label for="author">AUTHOR OR SOURCE</label>
+<input id="author" placeholder="Author, poet or oral tradition">
+</div>
+<div>
+<label for="format">CINEMATIC FORMAT</label>
+<select id="format">
+<option>Feature Film</option><option>Short Film</option><option>Documentary</option><option>Television Series</option>
+</select>
+</div>
+</div>
+<label for="story">STORY SUMMARY OR LITERARY EXTRACT</label>
+<textarea id="story" required placeholder="Describe the story, its characters, conflict, themes and important events..."></textarea>
+<label for="vision">YOUR CINEMATIC VISION</label>
+<textarea id="vision" placeholder="What atmosphere, visual style, historical setting or message should the film communicate?"></textarea>
+<button class="btn" type="submit">Develop Story Outline</button>
+</form>
+<div class="output" id="output">
+<h2 id="outTitle"></h2>
+<p id="outInfo"></p>
+<div id="scenes"></div>
+<div class="actions">
+<button class="btn" onclick="downloadOutline()">Download Story Outline</button>
+<button class="btn secondary" onclick="copyOutline()">Copy Outline</button>
+</div>
+</div>
+</div>
+<p class="note">This early prototype creates a structured planning outline from your description. It does not yet provide AI literary analysis, verified translation, a complete screenplay or an actual video. Those capabilities can be developed in later versions.</p>
+</div>
 </section>
 
 <section>
-  <div class="eyebrow">THE FUTURE OF LIT2FILM</div>
-  <h2>From Literary Text to Cinema</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Literary Research</h3>
-      <p>Verified sources, original texts, translations
-      and cultural consultation.</p>
-    </div>
-    <div class="card">
-      <h3>Screenwriting</h3>
-      <p>Character development, dialogue, scenes
-      and cinematic storytelling.</p>
-    </div>
-    <div class="card">
-      <h3>Visual Development</h3>
-      <p>Characters, costumes, environments
-      and storyboards.</p>
-    </div>
-    <div class="card">
-      <h3>Film Production</h3>
-      <p>Future development of animation, video,
-      narration, music and complete films.</p>
-    </div>
-  </div>
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">Our approach</div>
+<h2>Respect the source. Honour the culture.</h2>
+<p>A literary adaptation must do more than borrow a title. It should understand the work's language, historical setting, social context, characters and cultural significance.</p>
+</div>
+<div class="grid">
+<div class="card"><h3>Research</h3><p>Study the original work and its historical background.</p></div>
+<div class="card"><h3>Interpretation</h3><p>Understand themes, characters, symbolism and conflicts.</p></div>
+<div class="card"><h3>Adaptation</h3><p>Develop a cinematic narrative without losing the work's identity.</p></div>
+<div class="card"><h3>Production</h3><p>Prepare concepts for filmmakers and future audiences.</p></div>
+</div>
+</div>
 </section>
-
 </main>
 
 <footer>
-  <div class="logo">LIT<span>2</span>FILM</div>
-  <p>From literary heritage to global cinema.</p>
-  <p>Research · Preserve · Adapt · Share</p>
-  <p>© 2026 Lit2Film</p>
+<div class="container">
+<strong>LIT2FILM</strong> — Literature deserves a place on the screen.
+<p>Preserving literary heritage. Creating cinematic possibilities.</p>
+<p class="note">Cultural and literary research should be properly credited. Copyright, translation rights, permissions and community protocols must be checked before commercial production.</p>
+</div>
 </footer>
 
 <script>
 const library = [
- {language:"Pashto",title:"Poetry of Khushal Khan Khattak",
- author:"Khushal Khan Khattak",
- description:"A major Pashto poetic tradition exploring honour, leadership, identity and political life.",
- type:"Classical poetry"},
- {language:"Pashto",title:"Poetry of Rahman Baba",
- author:"Rahman Baba",
- description:"A celebrated Sufi tradition exploring love, humility, spirituality and human character.",
- type:"Sufi poetry"},
- {language:"Sindhi",title:"Shah Jo Risalo",
- author:"Shah Abdul Latif Bhittai",
- description:"A major work of Sindhi Sufi poetry involving folk heroines, spiritual journeys and human experience.",
- type:"Sufi poetry"},
- {language:"Sindhi",title:"Sassui and Punhun",
- author:"Sindhi folk tradition",
- description:"A famous romance of separation, devotion, hardship and determination.",
- type:"Folk romance"},
- {language:"Balochi",title:"Hani and Sheh Mureed",
- author:"Balochi oral tradition",
- description:"A renowned tragic romance preserved through Balochi oral and poetic traditions.",
- type:"Oral epic"},
- {language:"Balochi",title:"Balochi Heroic Poetry",
- author:"Various traditional poets",
- description:"A broad tradition of oral poetry concerning historical memory, identity and social values.",
- type:"Oral poetry"},
- {language:"Punjabi",title:"Heer",
- author:"Waris Shah",
- description:"A celebrated Punjabi romance exploring love, social power, family conflict and human suffering.",
- type:"Romantic epic"},
- {language:"Punjabi",title:"Poetry of Bulleh Shah",
- author:"Bulleh Shah",
- description:"Punjabi Sufi poetry addressing spiritual searching, identity, social divisions and love.",
- type:"Sufi poetry"},
- {language:"Punjabi",title:"Mirza Sahiban",
- author:"Punjabi folk tradition",
- description:"A tragic folk romance involving love, family loyalty and social conflict.",
- type:"Folk romance"}
+{language:"Pashto",title:"Poetry of Khushal Khan Khattak",author:"Khushal Khan Khattak",description:"Poetry associated with identity, courage, ethics, leadership and social life."},
+{language:"Pashto",title:"Poetry of Rahman Baba",author:"Rahman Baba",description:"Sufi poetry exploring love, humility, spirituality and human nature."},
+{language:"Sindhi",title:"Shah Jo Risalo",author:"Shah Abdul Latif Bhittai",description:"A major poetic collection containing symbolic stories, spiritual journeys and legendary heroines."},
+{language:"Sindhi",title:"Sassui and Punhun",author:"Sindhi folk romance",description:"A legendary journey of love, separation, determination and spiritual searching."},
+{language:"Balochi",title:"Hani and Sheh Mureed",author:"Balochi oral and literary tradition",description:"A celebrated tragic romance involving love, honour, loyalty and social expectations."},
+{language:"Balochi",title:"Balochi Heroic Poetry",author:"Balochi oral traditions",description:"Heroic narratives preserving cultural memory, courage and historical imagination."},
+{language:"Punjabi",title:"Heer",author:"Waris Shah",description:"A celebrated tragic romance exploring love, society, family and resistance."},
+{language:"Punjabi",title:"Poetry of Bulleh Shah",author:"Bulleh Shah",description:"Sufi poetry questioning social divisions and exploring love and spiritual freedom."},
+{language:"Punjabi",title:"Mirza Sahiban",author:"Punjabi folk romance",description:"A tragic folk narrative of love, family conflict and difficult choices."}
 ];
 
-const works=document.getElementById("works");
-const search=document.getElementById("search");
-const filter=document.getElementById("filter");
-
-function renderLibrary(){
- const q=search.value.toLowerCase().trim();
- const lang=filter.value;
- const found=library.filter(w=>
-  (lang==="all"||w.language===lang)&&
-  (w.title+" "+w.author+" "+w.description+" "+w.language)
-  .toLowerCase().includes(q)
- );
- works.innerHTML="";
- if(!found.length){
-  works.textContent="No matching works found.";
-  return;
- }
- found.forEach(w=>{
-  const card=document.createElement("article");
-  card.className="work";
-  const title=document.createElement("h3");
-  title.textContent=w.title;
-  const author=document.createElement("p");
-  author.className="muted";
-  author.textContent=w.author+" · "+w.language;
-  const desc=document.createElement("p");
-  desc.textContent=w.description;
-  const tag=document.createElement("span");
-  tag.className="tag";
-  tag.textContent=w.type;
-  const btn=document.createElement("button");
-  btn.className="btn secondary";
-  btn.textContent="Adapt this work";
-  btn.onclick=()=>{
-   document.getElementById("sourceTitle").value=w.title;
-   document.getElementById("language").value=w.language;
-   document.getElementById("vision").value=
-    "Preserve the literary, historical and cultural significance of "+w.title+".";
-   document.getElementById("studio").scrollIntoView({behavior:"smooth"});
-  };
-  card.append(title,author,desc,tag,document.createElement("br"),btn);
-  works.appendChild(card);
- });
+function renderWorks(items){
+const container=document.getElementById("works");
+container.innerHTML="";
+if(!items.length){container.innerHTML="<p>No matching works found.</p>";return;}
+items.forEach(w=>{
+const div=document.createElement("div");
+div.className="work";
+const tag=document.createElement("span");
+tag.className="tag";tag.textContent=w.language;
+const heading=document.createElement("h3");heading.textContent=w.title;
+const author=document.createElement("p");author.textContent="Author / source: "+w.author;
+const desc=document.createElement("p");desc.textContent=w.description;
+div.append(tag,heading,author,desc);container.appendChild(div);
+});
 }
-search.addEventListener("input",renderLibrary);
-filter.addEventListener("change",renderLibrary);
-renderLibrary();
+function filterWorks(){
+const q=document.getElementById("search").value.toLowerCase();
+const lang=document.getElementById("filter").value;
+renderWorks(library.filter(w=>(lang==="all"||w.language===lang)&&
+(w.title+" "+w.author+" "+w.description+" "+w.language).toLowerCase().includes(q)));
+}
+renderWorks(library);
 
-let screenplay="";
-
-document.getElementById("generate").onclick=()=>{
- const title=document.getElementById("sourceTitle").value.trim();
- const language=document.getElementById("language").value;
- const style=document.getElementById("style").value;
- const text=document.getElementById("text").value.trim();
- const vision=document.getElementById("vision").value.trim();
-
- if(!title||!text){
-  alert("Please enter the title and literary text or summary.");
-  return;
- }
-
- const sceneList=[
-  ["01","THE WORLD OF THE STORY",
-   "Introduce the historical and cultural setting. Establish the time, landscape, atmosphere and important characters."],
-  ["02","THE CHARACTERS",
-   "Introduce the central characters, their relationships, beliefs and motivations."],
-  ["03","THE CONFLICT",
-   "Develop the main tension or challenge found in the supplied literary material."],
-  ["04","THE TURNING POINT",
-   "Present the most important decision, confrontation or emotional change in the story."],
-  ["05","THE RESOLUTION",
-   "Develop the ending according to the source material, preserving its central meaning."]
- ];
-
- screenplay="LIT2FILM — FILM ADAPTATION PLAN\n"+
- "Title: "+title+"\nTradition: "+language+
- "\nFormat: "+style+"\n\nSOURCE MATERIAL:\n"+text+
- "\n\nCULTURAL AND FILM VISION:\n"+vision+"\n\n";
-
- const container=document.getElementById("scenes");
- container.innerHTML="";
-
- sceneList.forEach(s=>{
-  screenplay+="SCENE "+s[0]+": "+s[1]+"\n"+s[2]+"\n\n";
-  const div=document.createElement("div");
-  div.className="scene";
-  const small=document.createElement("small");
-  small.textContent="SCENE "+s[0];
-  const h=document.createElement("h3");
-  h.textContent=s[1];
-  const p=document.createElement("p");
-  p.textContent=s[2];
-  div.append(small,h,p);
-  container.appendChild(div);
- });
-
- screenplay+="\nDEVELOPMENT NOTE: This is a preliminary template-based scene plan, not a verified literary adaptation. Verify the source, translation, cultural and historical details with reliable sources and knowledgeable reviewers.";
-
- document.getElementById("resultTitle").textContent=title;
- document.getElementById("resultInfo").textContent=language+" · "+style+" · Preliminary draft";
- document.getElementById("output").style.display="block";
- document.getElementById("output").scrollIntoView({behavior:"smooth"});
-};
-
-document.getElementById("download").onclick=()=>{
- if(!screenplay)return;
- const blob=new Blob([screenplay],{type:"text/plain;charset=utf-8"});
- const url=URL.createObjectURL(blob);
- const a=document.createElement("a");
- a.href=url;
- a.download="Lit2Film-Screenplay-Plan.txt";
- a.click();
- URL.revokeObjectURL(url);
-};
+let savedOutline="";
+document.getElementById("adaptForm").addEventListener("submit",function(e){
+e.preventDefault();
+const title=document.getElementById("title").value.trim();
+const language=document.getElementById("language").value;
+const author=document.getElementById("author").value.trim();
+const format=document.getElementById("format").value;
+const story=document.getElementById("story").value.trim();
+const vision=document.getElementById("vision").value.trim();
+const parts=[
+["1. Opening — Introducing the world","Establish the setting, cultural environment and central character."],
+["2. The central character and desire","Introduce the protagonist, their needs, relationships and ambitions."],
+["3. Conflict and turning point","Present the main challenge, opposing forces and the event that changes the story."],
+["4. Climax — The decisive moment","Build towards the most important confrontation, decision or emotional revelation."],
+["5. Resolution — The lasting meaning","Show the consequences and leave the audience with the story's central message."]
+];
+savedOutline="LIT2FILM — ADAPTATION DEVELOPMENT\n\nTitle: "+title+"\nTradition: "+language+"\nAuthor/source: "+author+"\nFormat: "+format+"\n\nSOURCE STORY:\n"+story+"\n\nCINEMATIC VISION:\n"+vision+"\n\n";
+parts.forEach(p=>savedOutline+=p[0]+"\n"+p[1]+"\n\n");
+document.getElementById("outTitle").textContent=title;
+document.getElementById("outInfo").textContent=language+" | "+format+" | "+(author||"Source not specified");
+const scenes=document.getElementById("scenes");
+scenes.innerHTML="";
+parts.forEach(p=>{
+const h=document.createElement("h3");h.textContent=p[0];
+const para=document.createElement("p");para.textContent=p[1];
+scenes.append(h,para);
+});
+document.getElementById("output").style.display="block";
+document.getElementById("output").scrollIntoView({behavior:"smooth",block:"start"});
+});
+function downloadOutline(){
+const blob=new Blob([savedOutline],{type:"text/plain;charset=utf-8"});
+const url=URL.createObjectURL(blob);
+const a=document.createElement("a");a.href=url;a.download="Lit2Film-Story-Outline.txt";a.click();
+URL.revokeObjectURL(url);
+}
+function copyOutline(){
+if(!savedOutline)return;
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(savedOutline).then(()=>alert("Outline copied."));
+}else{alert("Please use the Download button to save your outline.");}
+}
 </script>
 </body>
 </html>
-
